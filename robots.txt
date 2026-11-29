@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://evo.sectools.tw/sitemap.xml
