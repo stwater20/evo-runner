@@ -79,19 +79,21 @@ h2{font-size:18px;font-weight:900;margin:0;letter-spacing:.04em}
 <link rel="canonical" href="https://evo.sectools.tw/">
 <style>
 /* SecTools.tw support */
-.st-support { display: flex; justify-content: center; align-items: center; box-sizing: border-box; width: 100%; padding: 16px 12px; }
-a.st-coffee {
-  display: inline-flex; align-items: center; justify-content: center;
-  box-sizing: border-box; max-width: 100%; width: fit-content; min-height: 44px;
-  padding: 8px; gap: 6px; border: 0; border-radius: 4px;
-  background: transparent; color: inherit; text-decoration: none; text-transform: none;
-  font: 500 14px/1.4 system-ui, sans-serif; letter-spacing: normal; white-space: nowrap;
+.st-support {
+  display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center;
+  vertical-align: middle; width: max-content; max-width: 100%; gap: 0 18px; font-size: 13px; line-height: 1.5;
 }
-a.st-coffee svg { flex: none; width: 16px; height: 16px; fill: none; stroke: currentColor; }
-a.st-coffee span { font: inherit; color: inherit; letter-spacing: inherit; }
-a.st-coffee:hover { background: transparent; color: inherit; text-decoration: underline; text-underline-offset: 3px; }
-a.st-coffee:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
-@media print { .st-support, a.st-coffee { display: none; } }
+.st-support a {
+  display: inline-flex; align-items: center; min-height: 44px; gap: 6px;
+  color: var(--fg); border-bottom: 0; text-decoration: none; text-underline-offset: 3px;
+  overflow-wrap: anywhere; word-break: normal;
+}
+.st-support a:hover { text-decoration: underline; }
+.st-support a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.st-support .st-coffee { flex: none; font-weight: 500; white-space: nowrap; }
+.st-coffee svg { width: 16px; height: 16px; flex: none; stroke: currentColor; fill: none; }
+@media (max-width: 480px) { .st-support { column-gap: 12px; } }
+@media print { .st-coffee { display: none; } }
 </style>
 </head>
 <body>
@@ -123,8 +125,8 @@ a.st-coffee:focus-visible { outline: 2px solid currentColor; outline-offset: 4px
     </div>
     <ol class="ladder" id="ladder"></ol>
   </section>
-  <p style="text-align:center;font-size:13px;opacity:.75;margin:24px 0 8px">由 SecTools.tw 製作 · 更多免費小遊戲與工具：<a href="https://sectools.tw/tools?utm_source=evo&amp;utm_medium=referral&amp;utm_campaign=crosslink" target="_blank" rel="noopener">神奇無用工具集</a></p>
-<div class="st-support"><a class="st-coffee" href="https://sectools.tw/support" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 10h2a3 3 0 0 1 0 6h-2M6 5V3m4 2V2m4 3V3"/></svg><span>小額贊助</span></a></div>
+  <footer style="text-align:center;font-size:13px;margin:24px 0 8px">由 SecTools.tw 製作 · 更多免費小遊戲與工具：<span class="st-support"><a href="https://sectools.tw/tools?utm_source=evo&amp;utm_medium=referral&amp;utm_campaign=crosslink" target="_blank" rel="noopener">神奇無用工具集</a>
+      <a class="st-coffee" href="https://sectools.tw/support" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 10h2a3 3 0 0 1 0 6h-2M6 5V3m4 2V2m4 3V3"/></svg><span>小額贊助</span></a></span></footer>
 </main>
 
 <script>
